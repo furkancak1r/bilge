@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+models/
+*.safetensors
+*.gguf
+.env
+AUTO_MISSION-*.md
